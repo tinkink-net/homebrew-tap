@@ -8,7 +8,6 @@ cask "msg-reader" do
   homepage "https://msg-reader.tinkmail.me/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :catalina"
 
   app "TinkMsgReader.app"
 
