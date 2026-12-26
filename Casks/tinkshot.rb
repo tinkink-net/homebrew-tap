@@ -2,12 +2,12 @@ cask "tinkshot" do
   arch arm: "arm64"
 
   version "1.0.0"
-  sha256 "0d1ec57a2dffae1e799f18c0050923f78a445f0f0af36001f4de86cd1b02902d"
+  sha256 "0b6c84d482954d3f7152d1415b4952db12eda7f7af1d3a408bcd21e736694408"
 
   url "https://dl.tink.ink/tinkshot/tinkshot-#{version}-#{arch}.dmg"
   name "TinkShot"
   desc "Fast, lightweight macOS screenshot & annotation utility"
-  homepage "https://github.com/tinkink-net/tinkshot"
+  homepage "https://tinkshot.tink.ink"
 
   depends_on arch: :arm64
 
